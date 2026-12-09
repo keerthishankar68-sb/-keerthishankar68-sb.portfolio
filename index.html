@@ -118,15 +118,31 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   display:grid;grid-template-columns:1.35fr .95fr;gap:2.5rem;align-items:end;
 }
 .hero h1{
-  font-size:clamp(2.8rem,7vw,5.2rem);
-  font-weight:800;line-height:.98;letter-spacing:-.04em;margin:0 0 1.2rem;
+  font-size:clamp(3.5rem,10vw,6.8rem);
+  font-weight:800;line-height:.94;letter-spacing:-.045em;margin:0 0 .9rem;
+  animation:namePop .65s cubic-bezier(.22,1.25,.36,1) both;
 }
-.hero h1 em{
+.hero h1 .name-accent{
+  position:relative;display:inline-block;
+  color:var(--accent);
+  background:linear-gradient(var(--gold),var(--gold)) 0 88%/0% .2em no-repeat;
+  animation:highlightSweep .9s .35s ease-out forwards;
+}
+@keyframes namePop{
+  0%{opacity:0;transform:translateY(18px) scale(.96)}
+  100%{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes highlightSweep{to{background-size:100% .2em}}
+.hero-tagline{
+  font-size:clamp(1.25rem,2.6vw,1.65rem);font-weight:700;letter-spacing:-.02em;
+  line-height:1.3;margin:0 0 .85rem;color:var(--ink);
+}
+.hero-tagline em{
   font-family:var(--serif);font-style:italic;font-weight:400;
-  color:var(--accent);letter-spacing:-.01em;
+  color:var(--accent);font-size:1.12em;
 }
 .hero-lead{
-  font-size:1.15rem;color:var(--muted);max-width:37rem;margin:0 0 1.8rem;
+  font-size:1.06rem;color:var(--muted);max-width:36rem;margin:0 0 1.8rem;
 }
 .hero-lead strong{color:var(--ink);font-weight:600}
 .cta-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
@@ -313,6 +329,8 @@ footer{
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
+  .hero h1,.hero h1 .name-accent{animation:none}
+  .hero h1 .name-accent{background-size:100% .2em}
   .btn:hover,.proj:hover{transform:none}
 }
 </style>
@@ -350,9 +368,10 @@ footer{
 
       <div class="hero-grid">
         <div>
-          <h1>Building <em>intelligent</em> web products that actually hold up.</h1>
+          <h1>Keerthi <span class="name-accent">SB</span></h1>
+          <p class="hero-tagline">Building <em>intelligent</em> web products that actually hold up.</p>
           <p class="hero-lead">
-            I&rsquo;m <strong>Keerthi SB</strong>, a Bengaluru-based developer working across <strong>AI/ML</strong>, <strong>full-stack web engineering</strong>, and <strong>API security testing</strong>—from training models and wiring LLMs to shipping fast, resilient interfaces.
+            Bengaluru-based software developer working across <strong>AI/ML</strong>, <strong>full-stack web engineering</strong>, and <strong>API security testing</strong>—from training models and wiring LLMs to shipping fast, resilient interfaces.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#projects">Explore shipped work</a>
