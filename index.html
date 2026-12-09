@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Keerthi SB</title>
+<meta name="claude:search" content="Personal portfolio of Keerthi SB, a Bengaluru-based software developer working in AI/ML and full-stack web development. Shows internship experience, three shipped projects (Ollanode, Ollastack, Web API Security Prep), skills, education and contact links. Single scrolling page with a light and dark theme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f4; --surface:#ffffff; --ink:#14232b; --muted:#53656f; --line:#cfd9de;
+  --accent:#2447d6; --accent-ink:#ffffff; --mark:#f2b632;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Newsreader",Georgia,"Times New Roman",serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1a20;--surface:#17252d;--ink:#e8eff2;--muted:#9bb0ba;--line:#2a3c46;--accent:#8fa8ff;--accent-ink:#0f1a20;--mark:#e0a92a}
+}
+:root[data-theme="dark"]{--bg:#0f1a20;--surface:#17252d;--ink:#e8eff2;--muted:#9bb0ba;--line:#2a3c46;--accent:#8fa8ff;--accent-ink:#0f1a20;--mark:#e0a92a}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.15rem;line-height:1.65}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0;font-family:var(--display);font-weight:500;font-size:.95rem}
+nav .links{display:flex;gap:1.2rem;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{padding:4.5rem 0 4rem}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(3.4rem,13vw,9rem);line-height:.92;letter-spacing:-.04em;margin:0 0 1.5rem}
+.hero h1 span{background:linear-var(--mark),var(--mark)) 0 88%/0% .28em no-repeat;animation:sweep 1.1s .3s ease-out forwards}
+@keyframes sweep{to{background-size:100% .28em}}
+.hero p{max-width:36rem;font-size:1.35rem;margin:0 0 2rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;font-family:var(--display);font-weight:700}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:.4rem;text-decoration:none;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.alt{color:var(--accent)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:800;font-size:2rem;letter-spacing:-.02em;margin:0 0 1.8rem}
+h3{font-family:var(--display);font-weight:700;font-size:1.3rem;margin:0 0 .2rem}
+.meta{color:var(--muted);font-size:1rem;margin:0 0 .6rem}
+.about{max-width:42rem}
+.job{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;padding-bottom:2rem}
+.job .when{font-family:var(--display);font-weight:500;color:var(--muted);font-size:.95rem}
+.job ul{margin:.4rem 0 0;padding-left:1.2rem}
+.job li{margin-bottom:.3rem}
+.projects{display:grid;gap:1.4rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:.6rem;padding:1.6rem}
+.proj p{margin:.5rem 0}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 .6rem;padding:0;list-style:none;font-family:var(--display);font-size:.85rem;font-weight:500}
+.tags li{border:1px solid var(--line);border-radius:2rem;padding:.15rem .7rem;color:var(--muted)}
+.outcome{border-left:4px solid var(--mark);padding-left:.8rem;margin-top:.8rem}
+.learned{margin-top:.8rem}
+.learned strong{font-family:var(--display)}
+.skills{display:grid;grid-template-columns:11rem 1fr;gap:.7rem 1.5rem;margin:0}
+.skills dt{font-family:var(--display);font-weight:700}
+.skills dd{margin:0}
+.edu{display:grid;gap:1.2rem}
+.edu div{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem}
+.edu .when{font-family:var(--display);font-weight:500;color:var(--muted);font-size:.95rem}
+.edu p{margin:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.cols p{margin:.2rem 0 0}
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:1rem}
+@media (max-width:640px){
+  .job,.skills,.edu div{grid-template-columns:1fr;gap:.2rem}
+  .hero{padding-top:2.5rem}
+}
+@media (prefers-reduced-motion:reduce){.hero h1 span{animation:none;background-size:100% .28em}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <strong>Keerthi SB</strong>
+    <div class="links"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <h1>Keerthi <span>SB</span></h1>
+    <p>Software developer building AI-powered and full-stack web applications. Based in Bengaluru, India.</p>
+    <div class="btns">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn alt" href="mailto:keerthishankar68@gmail.com">Email me</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="about">I&rsquo;m a software developer with hands-on experience in AI/ML and full-stack development. I&rsquo;ve built responsive web apps, connected REST APIs, worked with databases, and tested applications for bugs and security issues. I work in Python, JavaScript, Go, HTML, CSS and PostgreSQL, and I like solving technical problems and picking up new tools.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="when">Jul 2 – Nov 30, 2026</div>
+      <div>
+        <h3>AI Full-Stack Intern</h3>
+        <p class="meta">Victor Chasex Pvt. Ltd. (Ollasoftware)</p>
+        <ul>
+          <li>Worked on frontend and backend development, API integrations and LLM integrations.</li>
+          <li>Helped with application testing, debugging and network diagnostics.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Mar – Apr 2026</div>
+      <div>
+        <h3>AI/ML Intern</h3>
+        <p class="meta">Victor Chasex Pvt. Ltd. (Ollasoftware)</p>
+        <ul>
+          <li>Built maintainable Python applications and full-stack solutions with APIs, databases and authentication.</li>
+          <li>Prepared datasets through preprocessing and feature engineering, then trained, evaluated and tuned models.</li>
+          <li>Supported debugging, testing, deployment and code reviews.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="proj">
+        <h3>Ollanode</h3>
+        <p class="meta">Video CDN and storage platform</p>
+        <p><strong>My role:</strong> frontend and backend development, with a focus on testing the API, storage and authentication, fixing bugs and documenting functional and security issues.</p>
+        <p>Ollanode is a platform for delivering and storing video through a CDN. I developed the frontend and backend, improved the interface, tested the API, storage and authentication, fixed bugs, and documented the functional and security issues I found.</p>
+        <ul class="tags"><li>Cloudflare</li><li>REST APIs</li><li>JavaScript</li><li>Web technologies</li></ul>
+        <p class="outcome">Stronger platform validation and wider testing coverage.</p>
+        <p class="learned"><strong>What I learned:</strong> how login, file storage and API requests are tested from the outside, how to spot security gaps in them, and how to write up an issue so a developer can reproduce and fix it.</p>
+        <p><a href="https://ollanode.com" target="_blank" rel="noopener">Visit ollanode.com</a></p>
+      </article>
+      <article class="proj">
+        <h3>Ollastack</h3>
+        <p class="meta">Marketing website and blog platform</p>
+        <p><strong>My role:</strong> frontend development and SEO setup: responsive pages, blog layouts, navigation and UI, plus metadata, canonical URLs and robots.txt, with testing and bug fixes.</p>
+        <p>Ollastack is the marketing website and blog for the platform. I refined responsive pages, blog layouts, navigation and UI, and handled the search setup: metadata, canonical URLs and a robots.txt file.</p>
+        <ul class="tags"><li>Astro</li><li>TypeScript</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li></ul>
+        <p class="outcome">Better content organization and search engine optimization.</p>
+        <p class="learned"><strong>What I learned:</strong> how technical SEO works in practice, why canonical URLs and metadata matter for search results, and how to build in Astro so pages stay responsive and easy to navigate.</p>
+        <p><a href="https://ollastack.com" target="_blank" rel="noopener">Visit ollastack.com</a></p>
+      </article>
+      <article class="proj">
+        <h3>Web API Security Prep</h3>
+        <p class="meta">Educational reference website</p>
+        <p><strong>My role:</strong> frontend development and content: built the responsive pages and organized the API security material, then tested and fixed bugs.</p>
+        <p>Web API Security Prep is a reference site for students learning how APIs get attacked and how to defend them. I built responsive pages with easy-to-navigate content on API security concepts, vulnerabilities and prevention.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Cloudflare Pages</li></ul>
+        <p class="outcome">A student-friendly resource that makes Web API security easier to learn and look up.</p>
+        <p class="learned"><strong>What I learned:</strong> the core API security concepts and common vulnerabilities, and how to explain them clearly and organize them so a learner can find what they need.</p>
+        <p><a href="https://webapisec.nhprep.com" target="_blank" rel="noopener">Visit webapisec.nhprep.com</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Programming</dt><dd>C, C#, Java, Python</dd>
+      <dt>Web and frameworks</dt><dd>Next.js, .NET, TypeScript, HTML, CSS, JavaScript</dd>
+      <dt>AI and ML</dt><dd>Model training and evaluation, data preprocessing, feature engineering, RAG, semantic search, vector embeddings, LLM integration</dd>
+      <dt>Databases</dt><dd>MySQL, PostgreSQL</dd>
+      <dt>Tools</dt><dd>Git, GitHub, VS Code</dd>
+      <dt>Foundations</dt><dd>Data structures and algorithms, object-oriented programming, DBMS, operating systems, cloud technology</dd>
+      <dt>Working style</dt><dd>Problem solving, analytical thinking, teamwork, adaptability, communication</dd>
+    </dl>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><span class="when">2023 – 2026</span><p><strong>Bachelor of Computer Applications</strong><br>New Horizon College, Bengaluru. CGPA 9.43 / 10</p></div>
+      <div><span class="when">2021 – 2023</span><p><strong>Pre-University (PCMC)</strong><br>St. Francis PU College, Bengaluru. 62.5%</p></div>
+      <div><span class="when">2020</span><p><strong>SSLC (Class 10)</strong><br>Baldwin Indian High School, Bengaluru. 75.36%</p></div>
+    </div>
+  </section>
+
+  <section id="more">
+    <h2>Beyond the code</h2>
+    <div class="cols">
+      <div><h3>Achievements</h3><p>INR 25,000 cash prize for scoring centum in five subjects. Cash prize and medal for scoring centum in the SSLC examination.</p></div>
+      <div><h3>Languages</h3><p>English, Hindi, Kannada, Tamil and Telugu, all fluent.</p></div>
+      <div><h3>Interests</h3><p>Dance, hosting, art, NGO volunteering and travel vlogging.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Get in touch</h2>
+    <p class="about">I&rsquo;m open to software developer and AI/full-stack roles. The quickest way to reach me is email.</p>
+    <div class="btns">
+      <a class="btn main" href="mailto:keerthishankar68@gmail.com">keerthishankar68@gmail.com</a>
+      <a class="btn alt" href="tel:+916364894390">+91 63648 94390</a>
+    </div>
+  </section>
+
+  <footer>Keerthi SB, Bengaluru, India</footer>
+</div>
+</body>
+</html>
+
